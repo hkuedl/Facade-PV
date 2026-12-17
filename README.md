@@ -132,7 +132,7 @@ City- and grid-level results are also presented at
 [city-photovoltaics.com](https://city-photovoltaics.com/).
 
 ## Citation
-
+```
 @article{
 doi:10.1073/pnas.2605211123,
 author = {Xueyuan Cui  and Hao Li  and Zeyang Long  and Xiaohua Liu  and Chris P. Nielsen  and Michael B. McElroy  and Dabo Guan  and Jinyue Yan  and Chongqing Kang  and Xiaochen Liu  and Yi Wang },
@@ -143,3 +143,4 @@ number = {51},
 pages = {e2605211123},
 year = {2026},
 doi = {10.1073/pnas.2605211123}}
+```
