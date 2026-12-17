@@ -133,4 +133,13 @@ City- and grid-level results are also presented at
 
 ## Citation
 
-Citation information will be added after publication.
+@article{
+doi:10.1073/pnas.2605211123,
+author = {Xueyuan Cui  and Hao Li  and Zeyang Long  and Xiaohua Liu  and Chris P. Nielsen  and Michael B. McElroy  and Dabo Guan  and Jinyue Yan  and Chongqing Kang  and Xiaochen Liu  and Yi Wang },
+title = {Synergistic deployment of rooftop and facade photovoltaics advances cost-effective building decarbonization in China’s large cities},
+journal = {Proceedings of the National Academy of Sciences},
+volume = {123},
+number = {51},
+pages = {e2605211123},
+year = {2026},
+doi = {10.1073/pnas.2605211123}}
